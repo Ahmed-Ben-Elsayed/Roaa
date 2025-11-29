@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QUREO - منصة تعليمية مبتكرة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Q</div>
+        <div class="brand-text">
+          <div class="brand-title">QUREO</div>
+          <div class="brand-sub">منصة تعليمية تفاعلية</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#features">المزايا</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#contact">اتصل بنا</a>
+        <a class="nav-cta" href="#signup">جرب مجاناً</a>
+      </nav>
+      <button class="menu-toggle" aria-label="menu">☰</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h1>علّم بذكاء. تفاعل أكثر. نتائج أفضل مع QUREO</h1>
+          <p class="lead">منصة شاملة للدورات، التقييم الذكي، وتحليلات الأداء — مصممة للمدارس والشركات والمدرسين.</p>
+          <div class="hero-actions">
+            <button class="primary" onclick="scrollToSection('pricing')">ابدأ الآن</button>
+            <button class="secondary" onclick="scrollToSection('features')">لماذا QUREO؟</button>
+          </div>
+          <div class="features-preview">
+            <div class="feature-item">
+              <div class="fi-title">دورات تفاعلية</div>
+              <div class="fi-desc">دروس قصيرة وواجبات قابلة للتخصيص</div>
+            </div>
+            <div class="feature-item">
+              <div class="fi-title">تتبع الأداء</div>
+              <div class="fi-desc">لوحة تحكم ذكية وتقارير</div>
+            </div>
+            <div class="feature-item">
+              <div class="fi-title">تقييم آلي</div>
+              <div class="fi-desc">اختبارات تعطي ملاحظات فورية</div>
+            </div>
+          </div>
+        </div>
+        <aside class="hero-right">
+          <div class="card signup-card">
+            <div class="card-head">
+              <div class="card-title">انضم إلى QUREO</div>
+              <div class="card-sub">تجربة مجانية 14 يوم</div>
+            </div>
+            <form id="signup" onsubmit="return handleSignup(event)">
+              <input id="name" name="name" type="text" placeholder="الاسم" required>
+              <input id="email" name="email" type="email" placeholder="البريد الإلكتروني" required>
+              <button class="primary full" type="submit">جرب مجاناً</button>
+            </form>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-num">+1200</div>
+                <div class="stat-label">مدرسة ومعلم</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">+500</div>
+                <div class="stat-label">دورة جاهزة</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-head">
+          <h2>مزايا المنصة</h2>
+          <div class="section-sub">أدوات قوية لتصميم مسارات تعليمية ومتابعة التقدم</div>
+        </div>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>مصمم الدورات</h3>
+            <p>بناء وحدات تعليمية بسهولة وخصائص تفاعلية</p>
+          </div>
+          <div class="card">
+            <h3>أدوات الاختبار</h3>
+            <p>أسئلة متعددة وتقييم تلقائي وتقارير ذكية</p>
+          </div>
+          <div class="card">
+            <h3>لوحة المعلمين</h3>
+            <p>إدارة الطلاب والواجبات وتقييم الأداء</p>
+          </div>
+          <div class="card">
+            <h3>تحليلات</h3>
+            <p>تقارير واضحة وقابلة للتصدير</p>
+          </div>
+          <div class="card">
+            <h3>تكاملات</h3>
+            <p>ربط مع LMS وطرق دفع متنوعة</p>
+          </div>
+          <div class="card">
+            <h3>دعم</h3>
+            <p>دعم فني عربي متاح 24/7</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <h2>خطط الأسعار</h2>
+        <div class="pricing-grid">
+          <div class="plan card">
+            <div class="plan-title">أساسي</div>
+            <div class="plan-price">0 جنيه / شهر</div>
+            <div class="plan-desc">محدود للتجربة</div>
+          </div>
+          <div class="plan card">
+            <div class="plan-title">نمو</div>
+            <div class="plan-price">199 جنيه / شهر</div>
+            <div class="plan-desc">محتوى غير محدود ولوحة متقدمة</div>
+          </div>
+          <div class="plan card">
+            <div class="plan-title">مؤسسي</div>
+            <div class="plan-price">حسب الاتفاق</div>
+            <div class="plan-desc">حلول للمدارس والمؤسسات</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-left card">
+          <h3>لماذا تختار QUREO؟</h3>
+          <ul>
+            <li>تقنية بسيطة وسهلة للمدرسين</li>
+            <li>تقارير دقيقة لاتخاذ قرارات سريعة</li>
+            <li>تجربة مستخدم سلسة للطلاب</li>
+          </ul>
+        </div>
+        <div class="contact-right card">
+          <div class="contact-head">
+            <div class="contact-title">تواصل معنا</div>
+            <div class="contact-info">البريد: hello@qureo.example<br>هاتف: 0123456789</div>
+          </div>
+          <form id="contactForm" onsubmit="return handleContact(event)">
+            <input id="cname" name="cname" type="text" placeholder="اسمك" required>
+            <input id="cemail" name="cemail" type="email" placeholder="بريدك" required>
+            <textarea id="cmsg" name="cmsg" rows="3" placeholder="رسالتك"></textarea>
+            <button class="primary full" type="submit">أرسل</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2025 , Roaa Elsayed Ahmed Mohamed</div>
+      <div class="footer-links">
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
